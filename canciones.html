@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestra Música - Para Mi Amor</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/canciones.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Fondo Musical -->
+    <div class="music-background"></div>
+    <div class="music-notes"></div>
+    <div class="vinyl-record"></div>
+    <!-- Fondo con Jardín de Flores -->
+    <div class="music-background"></div>
+    <div class="garden-background"></div>
+    <div class="animated-flowers"></div>
+    <div class="falling-petals"></div>
+    <div class="music-notes"></div>
+    <div class="vinyl-record"></div>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="heart">❤️</span>
+                Para Mi Amor
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="nuestra-historia.html" class="nav-link">Nuestra Historia</a></li>
+                <li><a href="galeria.html" class="nav-link">Galería</a></li>
+                <li><a href="poemas.html" class="nav-link">Poemario</a></li>
+                <li><a href="canciones.html" class="nav-link active">Nuestra Canción</a></li>
+                <li><a href="sorpresas.html" class="nav-link">Sorpresas</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section Musical -->
+    <section class="music-hero">
+        <div class="music-hero-content">
+            <h1 class="music-title">Canciones que me recuerdan a ti</h1>
+            <p class="music-subtitle">Letras que describen lo que siento por ti</p>
+            <div class="music-icon">🎵</div>
+        </div>
+    </section>
+
+    <!-- Lista de Canciones -->
+    <section class="songs-container">
+        <div class="container">
+            <div class="songs-intro">
+                <h2>Para Ti, Natha 💖</h2>
+                <p>Cada canción en esta lista tiene un pedacito de nuestro amor. Cuando las escucho, pienso en ti y en todos los momentos especiales que hemos compartido.</p>
+            </div>
+
+            <div class="songs-grid">
+                <!-- CANCIÓN 1 -->
+                <div class="song-card">
+                    <div class="song-header">
+                        <div class="song-number">01</div>
+                        <div class="song-info">
+                            <h3 class="song-title">Eclipse</h3>
+                            <p class="song-artist">Anthres</p>
+                        </div>
+                        <div class="play-btn" onclick="playSong(1, 'assets/music/Eclipse.mp3')">🎵</div>
+                    </div>
+                    <div class="song-memory">
+                        <div class="memory-icon">💭</div>
+                        <div class="memory-text">
+                            <h4>Lo que me recuerda de ti:</h4>
+                            <p>Esta canción expresa muy bien lo que siento por ti y lo que haria por ti.</p>
+                        </div>
+                    </div>
+                    <div class="song-date">
+                        <span class="date-icon"></span>
+                    </div>
+                </div>
+
+                <!-- CANCIÓN 2 -->
+                <div class="song-card">
+                    <div class="song-header">
+                        <div class="song-number">02</div>
+                        <div class="song-info">
+                            <h3 class="song-title">Vivo pensando en ti</h3>
+                            <p class="song-artist">Felipe Peláez, Maluma</p>
+                        </div>
+                        <div class="play-btn" onclick="playSong(2, 'assets/music/Vivo pensando en ti.mp3')">🎵</div>
+                    </div>
+                    <div class="song-memory">
+                        <div class="memory-icon">💫</div>
+                        <div class="memory-text">
+                            <h4>Lo que me recuerda de ti:</h4>
+                            <p>Esta canción me recuerda como pasamos de ser amigos a novios, y lo bonito que fue que pasa eso.</p>
+                        </div>
+                    </div>
+                    <div class="song-date">
+                        <span class="date-icon"></span>
+                    </div>
+                </div>
+
+                <!-- CANCIÓN 3 -->
+                <div class="song-card">
+                    <div class="song-header">
+                        <div class="song-number">03</div>
+                        <div class="song-info">
+                            <h3 class="song-title">Mariposa</h3>
+                            <p class="song-artist">Jacinto</p>
+                        </div>
+                        <div class="play-btn" onclick="playSong(3, 'assets/music/Mariposa.mp3')">🎵</div>
+                    </div>
+                    <div class="song-memory">
+                        <div class="memory-icon">🌟</div>
+                        <div class="memory-text">
+                            <h4>Lo que me recuerda de ti:</h4>
+                            <p>Es una canción muy bonita que me recuerda que quiero estar contigo por muchisimo tiempo.</p>
+                        </div>
+                    </div>
+                    <div class="song-date">
+                        <span class="date-icon">📅</span>
+                    </div>
+                </div>
+
+                <!-- CANCIÓN 4 -->
+                <div class="song-card">
+                    <div class="song-header">
+                        <div class="song-number">04</div>
+                        <div class="song-info">
+                            <h3 class="song-title">Brillas</h3>
+                            <p class="song-artist">Leon Larregi</p>
+                        </div>
+                        <div class="play-btn" onclick="playSong(4, 'assets/music/Brillas.mp3')">🎵</div>
+                    </div>
+                    <div class="song-memory">
+                        <div class="memory-icon">🌹</div>
+                        <div class="memory-text">
+                            <h4>Lo que me recuerda de ti:</h4>
+                            <p>Me recuerda lo mucho que brillas ante mis ojos, cuando te visito y te veo que de inmediato empiezas a brillar.</p>
+                        </div>
+                    </div>
+                    <div class="song-date">
+                        <span class="date-icon">📅</span>
+                    </div>
+                </div>
+
+                <!-- CANCIÓN 5 -->
+                <div class="song-card">
+                    <div class="song-header">
+                        <div class="song-number">05</div>
+                        <div class="song-info">
+                            <h3 class="song-title">Te robare</h3>
+                            <p class="song-artist">Principe Royce</p>
+                        </div>
+                        <div class="play-btn" onclick="playSong(5, 'assets/music/Te robare.mp3')">🎵</div>
+                    </div>
+                    <div class="song-memory">
+                        <div class="memory-icon">💕</div>
+                        <div class="memory-text">
+                            <h4>Lo que me recuerda de ti:</h4>
+                            <p>Me recuerda que algun dia te voy a robar de tus padres para vivir juntos.</p>
+                        </div>
+                    </div>
+                    <div class="song-date">
+                        <span class="date-icon">📅</span>
+                    </div>
+                </div>
+
+                <!-- CANCIÓN 6 -->
+                <div class="song-card">
+                    <div class="song-header">
+                        <div class="song-number">06</div>
+                        <div class="song-info">
+                            <h3 class="song-title">Mi valentin</h3>
+                            <p class="song-artist">William Luna</p>
+                        </div>
+                        <div class="play-btn" onclick="playSong(6, 'assets/music/Mi valentin.mp3')">🎵</div>
+                    </div>
+                    <div class="song-memory">
+                        <div class="memory-icon">🎶</div>
+                        <div class="memory-text">
+                            <h4>Lo que me recuerda de ti:</h4>
+                            <p>Esta canción es muy especial ya que es de las primeras canciones que escuchamos juntos cuando nos estabamos conociendo.</p>
+                        </div>
+                    </div>
+                    <div class="song-date">
+                        <span class="date-icon">📅</span>
+                    </div>
+                </div> 
+
+            <!-- Mensaje Especial -->
+            <div class="music-message">
+                <div class="message-content">
+                    <h3>💌 Mi Mensaje Musical para Ti</h3>
+                    <p>"Mi amor, cada una de estas canciones es como una página de nuestro diario musical. Cuando las escucho, revivo esos momentos contigo y siento que el amor que te tengo se hace más fuerte. Eres la melodía más hermosa de mi vida."</p>
+                    <p class="message-signature">- Cristian Camilo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Nuestra banda sonora sigue escribiéndose... Hecho con 💖 para ti, Mi Querida Mujer Preciosa</p>
+        </div>
+    </footer>
+
+    <script src="js/canciones.js"></script>
+</body>
+</html>

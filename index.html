@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi Niña Preciosa</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Fondo Nocturno -->
+    <div class="night-sky"></div>
+    <div class="stars"></div>
+    <div class="fireflies"></div>
+    <div class="moon"></div>
+    <div class="mountains"></div>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="heart">❤️</span>
+                Para Mi Amor
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Inicio</a></li>
+                <li><a href="nuestra-historia.html" class="nav-link">Nuestra Historia</a></li>
+                <li><a href="galeria.html" class="nav-link">Galería</a></li>
+                <li><a href="poemas.html" class="nav-link">Poemario</a></li>
+                <li><a href="canciones.html" class="nav-link">Nuestra Canción</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Para <span class="highlight">Anyi Nathaly Delgado Delgado</span></h1>
+            <p class="hero-subtitle"></p>
+            <div class="hero-heart">💖</div>
+            <p class="hero-message">"Eres un sueño hecho realidad"</p>
+            <button class="cta-button" onclick="scrollToContent()">Descubre Mi Amor</button>
+        </div>
+        <div class="scroll-indicator">
+            <span>↓</span>
+        </div>
+    </section>
+
+    <!-- Sección de Bienvenida -->
+    <section class="welcome-section" id="content">
+        <div class="container">
+            <h2>Bienvenida a Nuestro Mundo</h2>
+            <div class="welcome-content">
+                <div class="welcome-text">
+                    <p>Querida <strong>Anyi Nathaly Delgado Delgado</strong>,</p>
+                    <p>He creado este espacio especial solo para ti, donde cada página es un recordario de lo mucho que significas para mí.</p>
+                    <p>Explora cada sección y descubre todo el amor que siento por ti.</p>
+                    <div class="signature">
+                        <p>Con todo mi amor,</p>
+                        <p class="signature-name">Cristian Camilo Cabrera Garcia</p>
+                    </div>
+                </div>
+                <div class="welcome-image">
+                    <div class="photo-frame">
+                        <img src="assets/images/nosotros.jpg" alt="Anyi y Cristian - Nuestra foto especial" class="love-photo">
+                        <div class="photo-caption">Mi mas bonita coincidencia 💖</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tarjetas de Secciones -->
+    <section class="sections-grid">
+        <div class="container">
+            <h2>Explora Nuestro Amor</h2>
+            <div class="grid">
+                <a href="nuestra-historia.html" class="section-card">
+                    <div class="card-icon">📖</div>
+                    <h3>Nuestra Historia</h3>
+                    <p>El viaje de nuestro amor desde el primer día</p>
+                </a>
+                
+                <a href="galeria.html" class="section-card">
+                    <div class="card-icon">🖼️</div>
+                    <h3>Galería de Recuerdos</h3>
+                    <p>Momentos capturados para la eternidad</p>
+                </a>
+                
+                <a href="poemas.html" class="section-card">
+                    <div class="card-icon">✍️</div>
+                    <h3>Poemario de Amor</h3>
+                    <p>Palabras que nacen de mi corazón</p>
+                </a>
+                
+                <a href="canciones.html" class="section-card">
+                    <div class="card-icon">🎵</div>
+                    <h3>Nuestra Música</h3>
+                    <p>La banda sonora de nuestro amor</p>
+                </a>
+                
+                <div class="section-card secret-card" onclick="showSecretMessage()">
+                    <div class="card-icon">🔒</div>
+                    <h3>Mensaje Especial</h3>
+                    <p>Solo para tus ojos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contador de Tiempo Juntos -->
+    <section class="counter-section">
+        <div class="container">
+            <h2>Llevamos Juntos</h2>
+            <div class="time-counter">
+                <div class="time-unit">
+                    <span id="years">0</span>
+                    <small>Año</small>
+                </div>
+                <div class="time-unit">
+                    <span id="months">0</span>
+                    <small>Meses</small>
+                </div>
+                <div class="time-unit">
+                    <span id="days">0</span>
+                    <small>Días</small>
+                </div>
+                <div class="time-unit">
+                    <span id="hours">0</span>
+                    <small>Horas</small>
+                </div>
+            </div>
+            <p class="counter-message">Y cada segundo a tu lado es un regalo</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Hecho con 💖 especialmente para ti, Mi Niña Preciosa</p>
+            <p class="footer-date" id="current-date"></p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

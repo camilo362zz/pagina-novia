@@ -1,0 +1,560 @@
+/* Fondo del Poemario */
+.poetry-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    z-index: -4;
+}
+
+.floating-words {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -3;
+    pointer-events: none;
+}
+
+.floating-word {
+    position: absolute;
+    font-family: 'Dancing Script', cursive;
+    color: rgba(255, 255, 255, 0.3);
+    font-size: 1.2rem;
+    opacity: 0;
+    animation: floatWord 15s ease-in infinite;
+}
+
+.ink-splatters {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    pointer-events: none;
+}
+
+.ink-splatter {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle, rgba(0, 0, 0, 0.1) 0%, transparent 70%);
+    border-radius: 50%;
+    animation: inkSpread 8s ease-in infinite;
+}
+
+.love-letters {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.love-letter {
+    position: absolute;
+    font-size: 1.5rem;
+    opacity: 0;
+    animation: floatLetter 12s ease-in infinite;
+}
+
+/* Hero Section del Poemario */
+.poetry-hero {
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+    background: rgba(0, 0, 0, 0.3);
+    margin: 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    overflow: hidden;
+}
+
+.poetry-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 20% 30%, rgba(102, 126, 234, 0.4) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(118, 75, 162, 0.4) 0%, transparent 50%);
+    z-index: -1;
+}
+
+.poetry-hero-content {
+    z-index: 2;
+}
+
+.poetry-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.5);
+    animation: fadeInUp 1s ease;
+}
+
+.poetry-subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    animation: fadeInUp 1s ease 0.3s both;
+}
+
+.poetry-icon {
+    font-size: 4rem;
+    animation: bounce 2s ease-in-out infinite;
+    animation-delay: 0.6s;
+}
+
+/* Contenedor de Poemas */
+.poems-container {
+    padding: 80px 20px;
+}
+
+.poems-intro {
+    text-align: center;
+    margin-bottom: 3rem;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.poems-intro h2 {
+    font-family: 'Playfair Display', serif;
+    color: #e91e63;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.poems-intro p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    color: #666;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Grid de Poemas */
+.poems-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+    margin-bottom: 4rem;
+}
+
+.poem-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.poem-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(45deg, #e91e63, #ff4081);
+}
+
+.poem-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Encabezado del Poema */
+.poem-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px dashed #ffafbd;
+}
+
+.poem-number {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #e91e63;
+    margin-right: 15px;
+    font-family: 'Playfair Display', serif;
+}
+
+.poem-info {
+    flex: 1;
+}
+
+.poem-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.poem-date {
+    color: #666;
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+.read-btn {
+    background: rgba(233, 30, 99, 0.1);
+    border: 2px solid #e91e63;
+    color: #e91e63;
+    padding: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.read-btn:hover {
+    background: #e91e63;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* Contenido del Poema */
+.poem-content {
+    position: relative;
+}
+
+.poem-text {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.3rem;
+    line-height: 1.8;
+    color: #555;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.poem-text p {
+    margin-bottom: 0.5rem;
+}
+
+.poem-message {
+    display: flex;
+    align-items: flex-start;
+    background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 3px solid #e91e63;
+}
+
+.message-icon {
+    font-size: 1.5rem;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+.poem-message p {
+    font-size: 0.9rem;
+    color: #666;
+    font-style: italic;
+    margin: 0;
+    line-height: 1.4;
+}
+
+/* Carta de Amor */
+.love-letter-section {
+    margin-bottom: 4rem;
+}
+
+.letter-container {
+    background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    position: relative;
+    overflow: hidden;
+}
+
+.letter-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" opacity="0.1"><path fill="white" d="M50 20Q60 30 70 20Q80 30 90 20Q100 30 90 40Q80 50 90 60Q100 70 90 80Q80 90 70 80Q60 70 50 80Q40 90 30 80Q20 70 10 80Q0 70 10 60Q20 50 10 40Q0 30 10 20Q20 30 30 20Q40 30 50 20Z"/></svg>');
+    background-size: 200px;
+    z-index: 0;
+}
+
+.letter-header {
+    text-align: center;
+    margin-bottom: 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+.letter-header h3 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.letter-date {
+    color: rgba(255, 255, 255, 0.8);
+    font-style: italic;
+}
+
+.letter-content {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 15px;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.letter-content p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 1.5rem;
+    color: #555;
+}
+
+.letter-signature {
+    text-align: right;
+    margin-top: 2rem;
+    font-style: italic;
+}
+
+.signature-name {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8rem;
+    color: #e91e63;
+    font-weight: bold;
+}
+
+/* Editor de Poemas */
+.write-poem-section {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.write-poem-section h3 {
+    font-family: 'Playfair Display', serif;
+    color: #e91e63;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.poem-editor {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#poemInput {
+    width: 100%;
+    height: 200px;
+    padding: 20px;
+    border: 2px solid #ffafbd;
+    border-radius: 15px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    resize: vertical;
+    background: rgba(255, 255, 255, 0.9);
+    transition: all 0.3s ease;
+}
+
+#poemInput:focus {
+    outline: none;
+    border-color: #e91e63;
+    box-shadow: 0 0 20px rgba(233, 30, 99, 0.2);
+}
+
+.editor-controls {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.save-btn, .clear-btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.save-btn {
+    background: #e91e63;
+    color: white;
+}
+
+.save-btn:hover {
+    background: #ff4081;
+    transform: translateY(-2px);
+}
+
+.clear-btn {
+    background: #666;
+    color: white;
+}
+
+.clear-btn:hover {
+    background: #888;
+    transform: translateY(-2px);
+}
+
+.saved-poems {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.user-poem {
+    background: linear-gradient(135deg, #f0f8ff, #e6f3ff);
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    border-left: 4px solid #64b5f6;
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* Animaciones */
+@keyframes floatWord {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.3;
+    }
+    90% {
+        opacity: 0.3;
+    }
+    100% {
+        transform: translateY(-100px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes inkSpread {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+    50% {
+        opacity: 0.1;
+    }
+    100% {
+        transform: scale(2);
+        opacity: 0;
+    }
+}
+
+@keyframes floatLetter {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.5;
+    }
+    90% {
+        opacity: 0.5;
+    }
+    100% {
+        transform: translateY(-100px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .poetry-hero {
+        height: 40vh;
+        margin: 10px;
+    }
+    
+    .poetry-title {
+        font-size: 2.5rem;
+    }
+    
+    .poems-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .poem-card {
+        padding: 20px;
+    }
+    
+    .letter-container {
+        padding: 30px 20px;
+    }
+    
+    .letter-header h3 {
+        font-size: 2rem;
+    }
+    
+    .write-poem-section {
+        padding: 30px 20px;
+    }
+    
+    .editor-controls {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .save-btn, .clear-btn {
+        width: 200px;
+    }
+}

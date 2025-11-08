@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de Recuerdos - Para Mi Amor</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/galeria.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Fondo de la Galería -->
+    <div class="gallery-background"></div>
+    <div class="floating-memories"></div>
+    <div class="photo-frames"></div>
+    <div class="sparkles"></div>
+
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="heart">❤️</span>
+                Para Mi Amor
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="nuestra-historia.html" class="nav-link">Nuestra Historia</a></li>
+                <li><a href="galeria.html" class="nav-link active">Galería</a></li>
+                <li><a href="poemas.html" class="nav-link">Poemario</a></li>
+                <li><a href="canciones.html" class="nav-link">Nuestra Canción</a></li>
+                <li><a href="sorpresas.html" class="nav-link">Sorpresas</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section de la Galería -->
+    <section class="gallery-hero">
+        <div class="gallery-hero-content">
+            <h1 class="gallery-title">Nuestra Galería de Recuerdos</h1>
+            <p class="gallery-subtitle">Momentos capturados para la eternidad</p>
+            <div class="gallery-icon">📸</div>
+        </div>
+    </section>
+
+    <!-- Galería de Fotos -->
+    <section class="gallery-container">
+        <div class="container">
+            <div class="gallery-intro">
+                <h2>Para Ti, Anyi Nathaly 💖</h2>
+                <p>Cada fotografía cuenta una historia de nuestro amor. Estos son los momentos más especiales que hemos compartido juntos, capturados para recordarlos por siempre.</p>
+            </div>
+
+            <!-- Filtros de Galería -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Todas</button>
+                <button class="filter-btn" data-filter="primeros-momentos">Primeros Momentos</button>
+                <button class="filter-btn" data-filter="aventuras">Aventuras</button>
+                <button class="filter-btn" data-filter="momentos-especiales">Momentos Especiales</button>
+                <button class="filter-btn" data-filter="selfies">Selfies</button>
+            </div>
+
+            <!-- Grid de Fotos -->
+            <div class="gallery-grid">
+                <!-- FOTO 1 -->
+                <div class="photo-card" data-category="primeros-momentos">
+                    <div class="photo-frame">
+                        <img src="assets/images/foto1.jpg" alt="Nuestro primer encuentro" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>El Primer Día</h3>
+                                <p>El momento en que nuestros caminos se cruzaron</p>
+                                <span class="photo-date">Junio 29, 2024</span>
+                            </div>
+                            <button class="view-btn" onclick="openLightbox(1)">👀 Ver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FOTO 2 -->
+                <div class="photo-card" data-category="aventuras">
+                    <div class="photo-frame">
+                        <img src="assets/images/foto2.jpg" alt="Nuestra primera aventura" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>Primera Aventura</h3>
+                                <p>Explorando el mundo juntos por primera vez</p>
+                                <span class="photo-date">Octubre 13, 2024</span>
+                            </div>
+                            <button class="view-btn" onclick="openLightbox(2)">👀 Ver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FOTO 3 -->
+                <div class="photo-card" data-category="momentos-especiales">
+                    <div class="photo-frame">
+                        <img src="assets/images/foto3.jpg" alt="Atardecer especial" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>Atardecer Mágico</h3>
+                                <p>Mirando la puesta de sol abrazados</p>
+                                <span class="photo-date">Julio 4, 2025</span>
+                            </div>
+                            <button class="view-btn" onclick="openLightbox(3)">👀 Ver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FOTO 4 -->
+                <div class="photo-card" data-category="selfies">
+                    <div class="photo-frame">
+                        <img src="assets/images/foto4.jpg" alt="Selfie divertido" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>Risa Compartida</h3>
+                                <p>Un momento espontáneo lleno de alegría</p>
+                                <span class="photo-date">Julio 8, 2025</span>
+                            </div>
+                            <button class="view-btn" onclick="openLightbox(4)">👀 Ver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FOTO 5 -->
+                <div class="photo-card" data-category="aventuras">
+                    <div class="photo-frame">
+                        <img src="assets/images/foto5.jpg" alt="Día de campo" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>Día de Campo</h3>
+                                <p>Disfrutando de la naturaleza juntos</p>
+                                <span class="photo-date">Julio 25, 2025</span>
+                            </div>
+                            <button class="view-btn" onclick="openLightbox(5)">👀 Ver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FOTO 6 -->
+                <div class="photo-card" data-category="momentos-especiales">
+                    <div class="photo-frame">
+                        <img src="assets/images/foto6.jpg" alt="Celebración especial" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>Celebración</h3>
+                                <p>Compartiendo logros y felicidad</p>
+                                <span class="photo-date">Diciembre 14, 2025</span>
+                            </div>
+                            <button class="view-btn" onclick="openLightbox(6)">👀 Ver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FOTO 7 -->
+                <div class="photo-card" data-category="selfies">
+                    <div class="photo-frame">
+                        <img src="assets/images/foto7.jpg" alt="Momento casual" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>Día Normal</h3>
+                                <p>Los momentos simples son los más especiales</p>
+                                <span class="photo-date">Enero 18, 2025</span>
+                            </div>
+                            <button class="view-btn" onclick="openLightbox(7)">👀 Ver</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FOTO 8 -->
+                <div class="photo-card" data-category="primeros-momentos">
+                    <div class="photo-frame">
+                        <img src="assets/images/foto8.jpg" alt="Primera cita" class="gallery-photo">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>Primera Cita</h3>
+                                <p>El comienzo de algo hermoso</p>
+                                <span class="photo-date">Diciembre 2025</span>
+                            </div>
+                            <button class="view-btn" onclick="openLightbox(8)">👀 Ver</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mensaje Especial -->
+            <div class="gallery-message">
+                <div class="message-content">
+                    <h3>💫 Cada Foto, Un Recuerdo</h3>
+                    <p>"Amor, cada una de estas fotografías es un tesoro para mí. Capturan no solo momentos, sino los sentimientos, las risas y el amor que compartimos. Mi favorita es siempre la próxima que tomaremos juntos."</p>
+                    <p class="message-signature">- Cristian Camilo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <span class="close-btn" onclick="closeLightbox()">&times;</span>
+            <img class="lightbox-image" id="lightbox-img">
+            <div class="lightbox-info">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-description"></p>
+                <span id="lightbox-date"></span>
+            </div>
+            <div class="lightbox-controls">
+                <button class="lightbox-btn prev-btn" onclick="changePhoto(-1)">❮</button>
+                <button class="lightbox-btn next-btn" onclick="changePhoto(1)">❯</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Nuestros recuerdos crecen cada día... Hecho con 💖 para ti, Anyi Nathaly</p>
+        </div>
+    </footer>
+
+    <script src="js/galeria.js"></script>
+</body>
+</html>

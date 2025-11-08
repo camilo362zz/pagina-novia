@@ -1,0 +1,446 @@
+/* Fondo Musical con Jardín de Flores */
+.music-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+    z-index: -4;
+}
+
+.garden-background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.1) 2%, transparent 5%),
+        radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.1) 2%, transparent 5%),
+        radial-gradient(circle at 40% 40%, rgba(255, 255, 255, 0.05) 3%, transparent 8%);
+    z-index: -3;
+}
+
+/* Flores Animadas */
+.animated-flowers {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    pointer-events: none;
+}
+
+.flower {
+    position: absolute;
+    animation: flowerBloom 8s ease-in-out infinite;
+}
+
+.flower-1 { animation-delay: 0s; }
+.flower-2 { animation-delay: 1s; }
+.flower-3 { animation-delay: 2s; }
+.flower-4 { animation-delay: 3s; }
+.flower-5 { animation-delay: 4s; }
+.flower-6 { animation-delay: 5s; }
+.flower-7 { animation-delay: 6s; }
+.flower-8 { animation-delay: 7s; }
+
+.flower::before {
+    content: "🌸";
+    font-size: 2rem;
+    filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.3));
+}
+
+.flower::after {
+    content: "";
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    height: 30px;
+    background: linear-gradient(to top, #4CAF50, #8BC34A);
+    border-radius: 1px;
+}
+
+/* Flores adicionales de diferentes tipos */
+.flower.rose::before { content: "🌹"; }
+.flower.tulip::before { content: "🌷"; }
+.flower.blossom::before { content: "💮"; }
+.flower.hibiscus::before { content: "🌺"; }
+.flower.sunflower::before { content: "🌻"; }
+
+/* Pétalos cayendo */
+.falling-petals {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.petal {
+    position: absolute;
+    width: 15px;
+    height: 15px;
+    background: linear-gradient(45deg, #ff6b6b, #ff8e8e);
+    clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+    opacity: 0.8;
+    animation: petalFall linear infinite;
+    filter: drop-shadow(1px 1px 2px rgba(0,0,0,0.2));
+}
+
+/* Notas musicales (mantener las anteriores) */
+.music-notes {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.music-note {
+    position: absolute;
+    font-size: 1.5rem;
+    opacity: 0;
+    animation: floatNote 8s ease-in infinite;
+    filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.3));
+}
+
+.vinyl-record {
+    position: fixed;
+    top: 20%;
+    right: 10%;
+    width: 150px;
+    height: 150px;
+    background: radial-gradient(circle, #333 30%, #000 70%);
+    border-radius: 50%;
+    border: 5px solid #8B4513;
+    animation: rotateVinyl 20s linear infinite;
+    z-index: -1;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+    filter: drop-shadow(5px 5px 15px rgba(0,0,0,0.5));
+}
+
+.vinyl-record::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 30px;
+    height: 30px;
+    background: #ffeb3b;
+    border-radius: 50%;
+    border: 3px solid #ff9800;
+}
+
+/* Hero Section con efecto floral */
+.music-hero {
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    position: relative;
+    background: rgba(0, 0, 0, 0.3);
+    margin: 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    overflow: hidden;
+}
+
+.music-hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: 
+        radial-gradient(circle at 20% 30%, rgba(255, 107, 107, 0.2) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(255, 193, 7, 0.2) 0%, transparent 50%),
+        radial-gradient(circle at 40% 80%, rgba(156, 39, 176, 0.2) 0%, transparent 50%);
+    z-index: -1;
+}
+
+.music-hero-content {
+    z-index: 2;
+}
+
+.music-title {
+    font-family: 'Dancing Script', cursive;
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    text-shadow: 3px 3px 8px rgba(0, 0, 0, 0.5);
+    animation: fadeInUp 1s ease;
+    background: linear-gradient(45deg, #fff, #ffeb3b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.music-subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    animation: fadeInUp 1s ease 0.3s both;
+}
+
+.music-icon {
+    font-size: 4rem;
+    animation: bounce 2s ease-in-out infinite;
+    animation-delay: 0.6s;
+    filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.3));
+}
+
+/* Tarjetas de canciones con efecto floral */
+.song-card {
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(15px);
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.song-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(45deg, #e91e63, #ff4081, #e91e63);
+    background-size: 200% 100%;
+    animation: gradientShift 3s ease infinite;
+}
+
+.song-card::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
+    transition: all 0.6s ease;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+}
+
+.song-card:hover::after {
+    width: 300px;
+    height: 300px;
+}
+
+.song-card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+}
+
+/* Memoria de la canción con fondo floral */
+.song-memory {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    background: linear-gradient(135deg, rgba(248, 249, 250, 0.9), rgba(233, 236, 239, 0.9));
+    padding: 20px;
+    border-radius: 15px;
+    border-left: 4px solid #e91e63;
+    position: relative;
+    overflow: hidden;
+}
+
+.song-memory::before {
+    content: "❀";
+    position: absolute;
+    top: -10px;
+    right: 10px;
+    font-size: 3rem;
+    opacity: 0.1;
+    color: #e91e63;
+}
+
+/* Mensaje musical con fondo floral */
+.music-message {
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.9), rgba(118, 75, 162, 0.9));
+    color: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.music-message::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: 
+        radial-gradient(circle at 20% 80%, rgba(255, 255, 255, 0.1) 2%, transparent 5%),
+        radial-gradient(circle at 80% 20%, rgba(255, 255, 255, 0.1) 2%, transparent 5%);
+    z-index: -1;
+}
+
+/* Nuevas Animaciones */
+@keyframes flowerBloom {
+    0%, 100% {
+        transform: scale(1) rotate(0deg);
+        opacity: 0.8;
+    }
+    50% {
+        transform: scale(1.1) rotate(5deg);
+        opacity: 1;
+    }
+}
+
+@keyframes petalFall {
+    to {
+        transform: translateY(100vh) rotate(360deg);
+    }
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes floatNote {
+    0% {
+        transform: translateY(100vh) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes rotateVinyl {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .music-hero {
+        height: 40vh;
+        margin: 10px;
+    }
+    
+    .music-title {
+        font-size: 2.5rem;
+    }
+    
+    .songs-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .flower::before {
+        font-size: 1.5rem;
+    }
+    
+    .vinyl-record {
+        width: 100px;
+        height: 100px;
+        right: 5%;
+    }
+}
+/* Estilos para la canción que se está reproduciendo */
+.song-card.playing {
+    background: rgba(255, 255, 255, 0.98);
+    box-shadow: 0 20px 40px rgba(233, 30, 99, 0.3);
+    border: 2px solid rgba(233, 30, 99, 0.5);
+}
+
+.song-card.playing::before {
+    background: linear-gradient(45deg, #e91e63, #ff4081, #e91e63);
+    animation: gradientShift 1s ease infinite;
+}
+
+.song-card.playing .song-number {
+    color: #ff4081;
+    text-shadow: 0 0 10px rgba(255, 64, 129, 0.5);
+}
+
+/* Efecto de onda sonora */
+.song-card.playing::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(233, 30, 99, 0.1) 0%, transparent 70%);
+    animation: soundWave 2s ease-out infinite;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+    z-index: -1;
+}
+
+@keyframes soundWave {
+    0% {
+        width: 100%;
+        height: 100%;
+        opacity: 0.5;
+    }
+    100% {
+        width: 120%;
+        height: 120%;
+        opacity: 0;
+    }
+}
+
+/* Controles de música responsivos */
+@media (max-width: 768px) {
+    .music-controls {
+        top: 80px;
+        right: 10px;
+        padding: 10px;
+        min-width: 100px;
+    }
+}
